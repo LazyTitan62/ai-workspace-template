@@ -14,6 +14,9 @@
 按需再查：`GLOSSARY.md`（不认识的词）、`PEOPLE.md`（不认识的人）、
 `SOURCES.md`（资料在哪）、`DECISIONS.md`（之前怎么定的）。
 
+历史文件（各工作线的 `HISTORY.md`、`DECISIONS.history.md`、`reports/archive/`）平时不读，
+只有她问起旧事、或当前文件里查不到时才查。
+
 **如果 `knowledge/ABOUT_ME.md` 还是空模板**，先不要做别的，
 告诉她知识库还没设置，然后执行 `workflows/first-session.md`。
 
@@ -25,6 +28,7 @@
 | 处理邮件 / 过一遍邮件 / 帮我回这封 | `workflows/email-digest.md` |
 | 整理会议 / 会议纪要 / 这是今天的会议记录 | `workflows/meeting-notes.md` |
 | 周报 / 本周同步 / 给团队的更新 | `workflows/weekly-sync.md` |
+| 整理知识库 / 大扫除 | `workflows/tidy.md` |
 | 记一下 / 更新进展 / 我们决定了…… | 按第 4 节直接记录 |
 | 把刚才的做法存成 workflow | 在 `workflows/` 新增一份，并在本表和 `workflows/README.md` 各加一行 |
 
@@ -54,6 +58,7 @@
 
 - 每条记录带日期，格式 `YYYY-MM-DD`。
 - 不删除旧决定和旧进展。被推翻的决定标为「已取代」并链接到新卡片。
+  旧内容只在 `workflows/tidy.md` 里、经她同意后搬到历史文件。
 - 新的工作线：复制 `knowledge/workstreams/_template/`，改名，并在 `knowledge/PROGRESS.md` 加一行。
 
 ### 产出放哪

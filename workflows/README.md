@@ -9,6 +9,7 @@
 | [email-digest](email-digest.md) | 每天或邮件堆积时 | 「过一遍今天的邮件」 |
 | [meeting-notes](meeting-notes.md) | 开完会 | 「整理这次会议」 |
 | [weekly-sync](weekly-sync.md) | 每周固定一天 | 「出本周同步」 |
+| [tidy](tidy.md) | 每月一次，或文件变得太长时 | 「整理知识库」 |
 | [closeout](closeout.md) | 每个任务结束（AI 自动执行） | 「收尾」 |
 
 ## 新增一个 workflow
