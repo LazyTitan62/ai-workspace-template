@@ -10,7 +10,16 @@
 | [meeting-notes](meeting-notes.md) | 开完会 | 「整理这次会议」 |
 | [weekly-sync](weekly-sync.md) | 每周固定一天 | 「出本周同步」 |
 | [tidy](tidy.md) | 每月一次，或文件变得太长时 | 「整理知识库」 |
+| [schedule](schedule.md) | 想让某个 workflow 定时自己跑 | 「把周同步设成每周五自动运行」 |
 | [closeout](closeout.md) | 每个任务结束（AI 自动执行） | 「收尾」 |
+
+## 自动运行中
+
+定时任务保存在 Claude 桌面版里。这张表是给你和 AI 看的记录，由 AI 在设置时维护。
+
+| Workflow | 什么时候 | 建立日期 |
+| --- | --- | --- |
+|  |  |  |
 
 ## 新增一个 workflow
 
